@@ -1,0 +1,48 @@
+.gradle
+.idea
+*.iml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android Studio files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Log Files
+*.log
+
+# Android Profiling
+*.hprof
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (commented out - included in repo)
+# google-services.json
+
+# Node modules
+node_modules/
+
+# Mac files
+.DS_Store
